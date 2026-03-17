@@ -293,6 +293,4 @@ if __name__ == '__main__':
     print(f"  XOR key    : 0x{FLAG_XOR_KEY:02X}")
     print(f"  Flag       : {FLAG}")
     print("=" * 50)
-    import os
-    port = int(os.environ.get('PORT', 5000))
-    app.run(debug=False, host='0.0.0.0', port=port)
+    app.run(debug=False, host='0.0.0.0', port=5000)
